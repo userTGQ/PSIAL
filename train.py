@@ -211,6 +211,7 @@ class trainer:
     ):
         self.model = PSIAL(
             input_dim=input_dim,
+            channels=channels,
             num_nodes=num_nodes,
             input_len=input_len,
             output_len=output_len,
